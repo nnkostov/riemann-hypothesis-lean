@@ -1,0 +1,24 @@
+con-ron: accepted 2660201 declarations (--verified)
+	Command being timed: "/home/nkostov/rh-verify/con-ron/target/release/con-ron --verified --olean --jobs=16 --search-path=/home/nkostov/rh/.lake/packages/Cli/.lake/build/lib/lean:/home/nkostov/rh/.lake/packages/batteries/.lake/build/lib/lean:/home/nkostov/rh/.lake/packages/Qq/.lake/build/lib/lean:/home/nkostov/rh/.lake/packages/aesop/.lake/build/lib/lean:/home/nkostov/rh/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/nkostov/rh/.lake/packages/importGraph/.lake/build/lib/lean:/home/nkostov/rh/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/nkostov/rh/.lake/packages/plausible/.lake/build/lib/lean:/home/nkostov/rh/.lake/packages/mathlib/.lake/build/lib/lean:/home/nkostov/rh/.lake/build/lib/lean:/home/nkostov/.elan/toolchains/leanprover--lean4---v4.33.1/lib/lean -- Main"
+	User time (seconds): 22239.21
+	System time (seconds): 508.54
+	Percent of CPU this job got: 1180%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 32:06.90
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 18723384
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 602
+	Minor (reclaiming a frame) page faults: 33548858
+	Voluntary context switches: 1902350
+	Involuntary context switches: 40745
+	Swaps: 0
+	File system inputs: 125798952
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

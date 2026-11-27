@@ -1,0 +1,61 @@
+=== Start ===
+=== Starting lake build Main with LEAN_NUM_THREADS=16 at 2026-11-21T13:35:10Z ===
+
+=== Counts ===
+build.log lines: 2401696
+errors (^error:): 0
+failed jobs (✖): 0
+sorry warnings (declaration uses 'sorry'): 0
+
+=== Final build output & timing (last 40 lines of build.log) ===
+⚠ [183883/183893] Built Development.AbelianVarietyTheory.Proofs.SatakeParameters.LefschetzFixedPointFiniteEtaleCorrespondence (5.3s)
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/LefschetzFixedPointFiniteEtaleCorrespondence.lean:15:83: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: src/Development/AbelianVarietyTheory/Proofs/SatakeParameters/LefschetzFixedPointFiniteEtaleCorrespondence.lean:15:83: Unused tactic linter: `exact UpperTheory.Cb.lefschetz_fixedPoint_finite_etale_correspondence` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [183884/183893] Built Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.GeometricFlagBases.WeightOneGeometricRealization (10s)
+✔ [183885/183893] Built Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.GaloisRepresentationsOfThetaLift (13s)
+✔ [183886/183893] Built Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.RowSrc (13s)
+✔ [183887/183893] Built Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion (139s)
+✔ [183888/183893] Built Development.AutomorphicArithmetic.AutomorphicVarieties.SmallClassNumbers.CorGKOf (140s)
+✔ [183889/183893] Built Supplements.Kernels.MainTheorems (66s)
+✔ [183890/183893] Built Supplements.Kernels.MainTheoremsCritical (124s)
+✔ [183891/183893] Built Supplements.Kernels.MainTheoremsAll (36s)
+✔ [183892/183893] Built Main (38s)
+Build completed successfully (183893 jobs).
+	Command being timed: "lake build Main"
+	User time (seconds): 2635099.75
+	System time (seconds): 416538.41
+	Percent of CPU this job got: 1843%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 45:58:37
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 56333448
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2507364
+	Minor (reclaiming a frame) page faults: 39208147723
+	Voluntary context switches: 310606455
+	Involuntary context switches: 75612926
+	Swaps: 0
+	File system inputs: 898505008
+	File system outputs: 2313826152
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+
+=== Progress & reaper summary (progress.log head/tail) ===
+[2026-11-21 13:35:10Z] reaper started on /home/nkostov/rh (interval=5.0s, min_age=3.0s)
+[2026-11-21 13:35:10Z] olean=1/175187 reaped=0 (0.00 GiB) pending_setup=0 ram=1.4/94.3 GiB (avail 92.9 GiB, swap 0.0/32.0 GiB) free(/=939.6G/1006.9G, C:=207.1G/951.8G)
+[2026-11-21 13:36:10Z] olean=48/175187 reaped=42 (0.21 GiB) pending_setup=20 ram=11.2/94.3 GiB (avail 83.1 GiB, swap 0.0/32.0 GiB) free(/=939.5G/1006.9G, C:=207.1G/951.8G)
+...
+[2026-11-23 11:31:37Z] olean=175184/175187 reaped=175183 (1005.29 GiB) pending_setup=1 ram=7.5/94.3 GiB (avail 86.8 GiB, swap 1.6/32.0 GiB) free(/=841.7G/1006.9G, C:=87.2G/951.8G)
+[2026-11-23 11:32:41Z] olean=175185/175187 reaped=175184 (1005.33 GiB) pending_setup=1 ram=6.9/94.3 GiB (avail 87.4 GiB, swap 1.8/32.0 GiB) free(/=841.7G/1006.9G, C:=86.8G/951.8G)
+[2026-11-23 11:33:45Z] olean=175187/175187 reaped=175186 (1005.42 GiB) pending_setup=0 ram=4.7/94.3 GiB (avail 89.6 GiB, swap 1.4/32.0 GiB) free(/=841.8G/1006.9G, C:=86.8G/951.8G)
+[2026-11-23 11:33:48Z] olean=175187/175187 reaped=175186 (1005.42 GiB) pending_setup=0 ram=1.9/94.3 GiB (avail 92.4 GiB, swap 0.0/32.0 GiB) free(/=841.8G/1006.9G, C:=86.8G/951.8G) [stopped]
+[2026-11-23 11:33:48Z] olean=175187/175187 reaped=0 (0.00 GiB) pending_setup=0 ram=1.9/94.3 GiB (avail 92.4 GiB, swap 0.0/32.0 GiB) free(/=841.8G/1006.9G, C:=86.8G/951.8G)
