@@ -88,6 +88,10 @@ Launched inside `tmux` with `JOBS=16`:
 ---
 
 ## Included Artifacts
+* [docs/README.md](docs/README.md) — Documentation hub and quick navigation index
+* [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — Lake targets, subsystem breakdown, import closures, and proof assembly graph
+* [docs/REPRODUCING.md](docs/REPRODUCING.md) — Reproducible Windows + WSL2 setup, `.setup.json` reaper guide, and no-`sudo` `con-ron` build
+* [docs/TRUST_AUDIT.md](docs/TRUST_AUDIT.md) — Full 4-layer trust model, inspected metaprogramming/option audit, and Mathlib semantic checks
 * [PROOF_EXPLAINED.md](PROOF_EXPLAINED.md) — Detailed human-readable walkthrough of the proof
 * [verification/audit_repo.py](verification/audit_repo.py) — Portable static source & transitive import-closure scanner
 * [verification/Check.lean](verification/Check.lean) — Statement type-check and `#print axioms` target file
